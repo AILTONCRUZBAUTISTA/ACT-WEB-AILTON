@@ -1,0 +1,146 @@
+body { 
+    font-family: Arial, sans-serif; 
+    margin: 0; 
+    text-align: center;
+}
+
+
+/* 1. Nav ('cajas' animadas) */
+nav { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 10px 50px; 
+    border-bottom: 2px solid #eee; 
+    background-color: #fff; /* Aseguramos fondo blanco */
+}
+
+/* Estilos para la lista de enlaces */
+nav .nav-links { 
+    display: flex; 
+    list-style: none; 
+    gap: 10px; 
+    margin: 0;
+    padding: 0;
+}
+
+/* ESTILO CLAVE: Convertimos los enlaces (<a>) en cajas */
+nav .nav-links li a { 
+    text-decoration: none; 
+    color: #333; 
+    font-weight: bold; 
+    padding: 10px 20px; 
+    border-radius: 5px; 
+    display: block; /* Ocupa todo el espacio del padding */
+    
+    /* ANIMACIÓN: Definimos qué propiedades se animan y cuánto tardan */
+    transition: all 0.3s ease; 
+    border: 1px solid transparent; 
+}
+
+/* INTERACCIÓN (Hover): La animación al pasar el cursor */
+nav .nav-links li a:hover {
+    color: #007bff; 
+    background-color: #e3f2fd; 
+    border: 1px solid #b3e5fc; 
+    transform: translateY(-3px); /* Efecto de 'flotar' sutil */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Añade una sombra suave */
+}
+
+/* Efecto al hacer clic (Active) */
+nav .nav-links li a:active {
+    transform: translateY(-1px); 
+    box-shadow: 0 2px 3px rgba(0,0,0,0.1); /* Sombra más pequeña */
+}
+
+/* 2. Hero */
+.hero { 
+     background-color: #fbfcfd; 
+     background-image: url('Jokey.png');
+     padding: 150px; 
+     text-align: left;
+     font-size: 23px; 
+     background-repeat: no-repeat;
+     background-position: right;
+    }
+
+/* 3. Galería (Fondo Cubriendo la Sección) */
+#galeria {
+    background-image: url('hipodromo.png'); 
+    background-size: cover; 
+    background-repeat: no-repeat; 
+    background-position: center; 
+    padding: 60px 50px; 
+}
+
+#galeria h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+    text-align: center;
+    color: #0b0000; /* Cambia a white si tu fondo es muy oscuro */
+}
+
+.contenedor-galeria { 
+    display: grid; 
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px; 
+    justify-items: center; 
+}
+
+.item {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s ease;
+    width: 300px;
+}
+
+.item:hover {
+    transform: translateY(-5px); 
+}
+
+.item img { 
+    width: 100%; 
+    height: 200px; 
+    object-fit: cover; 
+}
+
+.item p {
+    font-weight: bold;
+    padding: 15px 0;
+    margin: 0;
+    color: #444;
+}
+
+/* 4. Interacción */
+.interaccion { 
+    padding: 150px 100px; 
+    background-color: #fdfdfe; 
+    text-align: left;
+    font-size: 25px; 
+    background-image: url('tec\ de\ mina.jpg');
+    background-position: right;
+    background-repeat: no-repeat;
+}
+
+
+/* 5. Footer */
+footer { 
+    padding: 20px; 
+    text-align: center; 
+    border-top: 2px solid #f1efef; 
+}
+
+footer ul { 
+    display: flex; 
+    justify-content: center; 
+    list-style: none; 
+    gap: 15px; 
+    padding: 0; }
+
+footer ul li a { 
+    text-decoration: none; 
+    color: blue; 
+}

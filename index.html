@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Sitio Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. Menú de navegación -->
+    <nav>
+        <div class="logo">Mi Sitio Web</div>
+        <ul class="nav-links"> <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#acerca">Acerca de</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- 2. Sección principal o hero -->
+    <section id="inicio" class="hero">
+    <h1>Bienvenido a mi página</h1>
+    <p>Aprendiendo a usar HTML, CSS y JavaScript</p>
+    <button onclick="alert('¡Gracias por visitar!')">Ver más</button>
+    </section>
+
+    <!-- 3. Galería de imágenes -->
+    <section id="galeria">
+        <h2>Galería</h2>
+        <div class="contenedor-galeria">
+            <div class="item"><img src="Gentildonna.png" alt="uma1"><p>Gentildonna</p></div>
+            <div class="item"><img src="Oguri_Cap.png" alt="uma2"><p>Oguri Cap</p></div>
+            <div class="item"><img src="Mayano_top_gun.png" alt="uma3"><p>Mayano Top Gun</p></div>
+            <div class="item"><img src="Super_Creek.png" alt="uma4"><p>Super Creek</p></div>
+        </div>
+    </section>
+
+    <!-- 4. Interaccion-->
+    <section id="contacto" class="interaccion">
+        <h2>Interacción</h2>
+        <p id="texto-interactivo">Haz clic para cambiar este mensaje.</p>
+        <button id="btn-cambiar">Gracias al profe kevin</button>
+    </section>
+
+    <!-- 5. Pie de página -->
+    <footer>
+        <p>2026 - Programación Web</p>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#acerca">Acerca de</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <p>l23230632@tecnm.edu.mx</p>
+    </footer>
+
+    <script src="lib.js"></script>
+</body>
+</html>
